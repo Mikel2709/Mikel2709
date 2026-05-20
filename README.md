@@ -1,6 +1,6 @@
 # Miguel Ángel Bedoya Montenegro 
 
-**Backend Developer | Java * Python * SQL * PostgreSQL * APIs REST **
+**Backend Developer | Java - Python - SQL - PostgreSQL - APIs REST **
 
 I am an Electronic Engineer with strong focus on software development, backend systems, databases and process automation. I enjoy building maintanable APIs, designing relational data models and creating business-oriented software solutions.
 
